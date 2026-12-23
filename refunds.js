@@ -4,7 +4,7 @@ function refundPayment(payment, amount) {
   const remaining = payment.amount - payment.refunded;
 
   // Only a full refund of what remains is allowed
-  if (amount !== remaining) {
+  if (amount <= 0 || amount > remaining) {
     throw new Error("Refund amount must equal the remaining balance");
   }
 
