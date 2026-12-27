@@ -4,3 +4,4 @@
 2. Every change to refund logic comes with a test.
 3. Error messages say what failed and why.
 4. Never log card numbers, tokens, or keys.
+5. Every refund records who requested it.
